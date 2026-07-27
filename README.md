@@ -1,6 +1,6 @@
 # Hi, I'm Yedupati Rohan 👋
 
-**AI Engineer | Full Stack Developer **
+**AI Engineer | Full Stack Developer | Software Development **
 
 I recently graduated with a B.Tech in Computer Science Engineering from KL University. I enjoy building intelligent, production-ready applications using **Java, Python, React, FastAPI, and Large Language Models (LLMs)**. My interests lie in **AI Engineering, Full Stack Development, Agentic AI, intelligent automation, and scalable backend systems**.
 
