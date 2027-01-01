@@ -1,73 +1,98 @@
 # Hi, I'm Yedupati Rohan 👋
 
-**AI Engineer | Full Stack Developer | Software Development **
+### Software Developer | AI Engineer | Full Stack Developer
 
-I recently graduated with a B.Tech in Computer Science Engineering from KL University. I enjoy building intelligent, production-ready applications using **Java, Python, React, FastAPI, and Large Language Models (LLMs)**. My interests lie in **AI Engineering, Full Stack Development, Agentic AI, intelligent automation, and scalable backend systems**.
+I'm a 2026 Computer Science graduate from **KL University** with a strong interest in building practical software solutions and AI-powered applications.
+
+I work with **Python, Java, FastAPI, React.js, and REST APIs**, and enjoy integrating Large Language Models into applications. I'm particularly interested in **Generative AI, Agentic AI, backend engineering, and scalable application development**.
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Skills
 
 **Languages**
-- Java
-- Python
-- C
+- Python, Java, C
 
-**Frameworks & Libraries**
-- FastAPI
-- React.js
+**Frontend**
+- React.js, HTML, CSS, JavaScript
 
 **Backend**
-- REST APIs
-- API Integration
-- Microservices
+- FastAPI, REST APIs, API Integration
 
-**AI**
-- LLM Applications
-- Agentic AI
-- Prompt Engineering
-- Gemini API
-- Natural Language Processing (NLP)
+**AI & Machine Learning**
+- Generative AI, LLM Integration, Gemini API
+- Prompt Engineering, NLP, Machine Learning
+- Exploring RAG, LangChain, LangGraph, and AI Agents
 
-**Database**
-- MySQL
+**Databases**
+- PostgreSQL, MySQL, SQLite
 
 **Tools**
-- GitHub
-- VS Code
+- Git, GitHub, VS Code
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### NayePankh AI Volunteer Assistant
+### 1. [Atmos AI – Weather Intelligence](https://github.com/yedupatirohan/ai-weather-assistant)
+An AI-powered weather assistant that combines conversational AI with real-time weather data.
 
-An AI-powered full-stack application that helps NGO volunteers through an intelligent conversational assistant.
+- Built a full-stack application with a React frontend and FastAPI backend.
+- Integrated Gemini API for conversational interactions and Open-Meteo for weather information.
+- Implemented session-based conversations, API validation, and automated tests.
+- Deployed using Vercel and Render.
 
-**Tech Stack:** Python, FastAPI, React.js, Gemini API
+**Tech:** Python, FastAPI, React.js, Gemini API, Open-Meteo, SQLite
 
-**Key Features**
-- AI-powered conversational assistant
-- Agentic AI workflow design
-- REST API development
-- Frontend–backend integration
-- Production deployment using Netlify & Render
+🔗 [Live Demo](https://atmos-ai-one.vercel.app/)
 
-🔗 **Live Demo:** https://beamish-stroopwafel-aafc57.netlify.app/
+### 2. [Event Ticket Booking System](https://github.com/yedupatirohan/event-ticket-booking)
+A full-stack event booking application focused on secure booking workflows and reliable backend operations.
+
+- Implemented JWT authentication and role-based authorization.
+- Developed event management, ticket booking, and cancellation APIs.
+- Added validation, database transactions, and safeguards against overbooking.
+- Included backend and frontend tests.
+
+**Tech:** Python, FastAPI, React.js, PostgreSQL, JWT, Pytest
+
+### 3. [OpsPilot – AI Incident Management Platform](https://github.com/yedupatirohan/opspilot)
+An ongoing project focused on building an AI-assisted platform for incident management.
+
+- Developing incident management APIs using FastAPI.
+- Working with SQLAlchemy, database migrations, and automated testing.
+- Exploring RAG and agent-based workflows for intelligent incident assistance.
+
+**Tech:** Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL
+
+**Status:** In Progress
+
+### 4. NayePankh – AI Volunteer Assistant
+An AI-powered conversational assistant designed to support NGO volunteers.
+
+- Built an application using FastAPI, React.js, and Gemini API.
+- Developed conversational assistant functionality and frontend–backend integration.
+- Deployed using Netlify and Render.
+
+**Tech:** Python, FastAPI, React.js, Gemini API
+
+🔗 [Live Demo](https://beamish-stroopwafel-aafc57.netlify.app/)
 
 ---
 
-## 🌱 Currently Exploring
+## 🌱 Currently Learning
 
-- Agentic AI Systems
-- AI Workflow Automation
-- LLM Integration
-- Backend Engineering
-- Enterprise AI Applications
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI and LangGraph
+- LLM Application Development
+- Vector Databases
+- Docker and Local LLM Deployment
 
 ---
 
-## 📫 Connect
+## 🤝 Let's Connect
 
-- **LinkedIn:** https://www.linkedin.com/in/yedupatirohan/
+- **LinkedIn:** [Yedupati Rohan](https://www.linkedin.com/in/yedupatirohan/)
+- **GitHub:** [yedupatirohan](https://github.com/yedupatirohan)
 - **Email:** rohanbunuu2881@gmail.com
+
